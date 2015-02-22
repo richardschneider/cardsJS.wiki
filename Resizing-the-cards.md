@@ -1,4 +1,4 @@
-The card SVG images maintain the aspect ratio of an image.  All you need to do is to set width of the `card`.  For example in JQuery
+The card SVG images maintain the aspect ratio of an image.  All you need to do is to set the width of the `card`.  For example in JQuery
 
     $("card").width("100px")
 
