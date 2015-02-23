@@ -6,3 +6,14 @@ As Nicolas Gallagher has [blogged](http://nicolasgallagher.com/git-checkout-spec
     git checkout master -- cards.css
     git checkout master -- cards.js
     git commit -m "Update cardsJS from master"
+## Update
+I finding this workflow very annoying because testing usually involves running the demo HTMLs.
+
+I've decided to just mirror `master` in `gh-pages`; see XXX [blog]() for more details.
+
+    git checkout gh-pages
+    git rebase master
+    git push origin gh-pages
+    git checkout master
+
+Now if only I can find a cloud service that detects a change to `master` and runs the above script!
