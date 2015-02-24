@@ -7,7 +7,7 @@ The rendering of a fan layout, `<div class='hand fan> ... </div>`, is controlled
 
 ## javascript
 
-The parameters for all fan layout on the page can be changed with the following javascript
+The parameters for all fan layouts on the page can be changed with the following javascript
 
 ```javascript
 cards.options.radius = 200;
