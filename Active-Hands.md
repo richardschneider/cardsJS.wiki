@@ -9,6 +9,6 @@ You can change the behaviour
 
 ```javascript
 cards.playCard = function($card) {
-   console.alert($card.attr('cid') + " was selected.");
+   alert($card.attr('cid') + ' was selected.');
 }
 ```
