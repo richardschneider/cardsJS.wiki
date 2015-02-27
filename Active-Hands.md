@@ -6,8 +6,8 @@ When the card is clicked, `cards.playCard` is called passing the jquery card ele
 cards.playCard = cards.remove
 ```
 You can change the behaviour
+```javascript
 cards.playCard = function ($card) {
   alert(cards.cid($card) + ' was selected.');
 }
-```javascript
 ```
