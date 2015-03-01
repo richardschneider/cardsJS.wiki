@@ -8,7 +8,7 @@ The rendering of a standard hand layout, `<div class='hand> ... </div>`, is cont
 
 ## html
 
-The parameters for a specific handlayout can be changed with the `data-hand` attribute
+The parameters for a specific hand layout can be declared with the `data-hand` attribute
 
 ```html
 <div class='hand' data-hand='flow: horizontal; spacing: 0.2; width: 90;'>
@@ -18,7 +18,7 @@ The parameters for a specific handlayout can be changed with the `data-hand` att
 
 ## knockout
 
-The parameters for a specific layout are declared with the `hand` binding of the `data-bind` attribute. Parameter values can constant or a `ko.observable`.
+The parameters for a specific hand layout are declared with the `hand` binding of the `data-bind` attribute. Parameter values can constant or a `ko.observable`.
 
 ```html
 <div class='hand' data-bind='hand: {flow: "horizontal", spacing: 0.4, width: 90}'>
