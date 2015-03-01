@@ -21,7 +21,7 @@ The parameters for a specific handlayout can be changed with the `data-hand` att
 The parameters for a specific layout are declared with the `hand` binding of the `data-bind` attribute. Parameter values can constant or a `ko.observable`.
 
 ```html
-<div class='hand' data-bind='hand: {radius: 'horizontal', spacing: 0.4, width: 90}'>
+<div class='hand' data-bind='hand: {flow: "horizontal", spacing: 0.4, width: 90}'>
   ...
 </div>
 ```
