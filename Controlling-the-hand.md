@@ -5,6 +5,8 @@ The rendering of a standard hand layout, `<div class='hand> ... </div>`, is cont
 | `flow` | Determines the direction of the cards (left to right or top to bottom). Either 'horizontal' or 'vertical`.  The default is 'horizontal'. |
 | `spacing` | The percentage of the card that is shown.  The default value is 0.2 |
 | `width` | The pixel width of the card image. The height is automatically calculated to maintain the aspect ratio. |
+| `cards` | The cards to show.  Can be either a space separated list of card names or an array of card names, e.g. `'AS KS'` or `['AS', 'KS']` |
+
 
 ## html
 
