@@ -22,8 +22,7 @@ cards.options.width = 90;
 The parameters for a specific fan layout can be changed with the `data-hand` attribute
 
 ```html
-<div class='hand fan' data-fan='radius: 200; spacing: 0.4; width: 90;'>
-  ...
+<div class='fan' data-fan='spacing: 0.1; width: 80; radius: 80; cards: AS,KS'>
 </div>
 ```
 
@@ -32,7 +31,13 @@ The parameters for a specific fan layout can be changed with the `data-hand` att
 The parameters for a specific fan layout are declared with the `fan` binding of the `data-bind` attribute. Parameter values can be constant or a `ko.observable`.
 
 ```html
-<div class='hand' data-bind='fan: {radius: 200, spacing: 0.4, width: 90}'>
-  ...
+<div class='hand' data-bind='fan: {radius: 200, spacing: 0.4, width: 90, cards: cards}'>
 </div>
+```
+
+```javascript
+var model = {
+cards: ko.observable("AS KS"),
+};
+ko.applyBindings(model);
 ```
