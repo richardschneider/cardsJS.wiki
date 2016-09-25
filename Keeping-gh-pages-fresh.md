@@ -7,7 +7,7 @@ As Nicolas Gallagher has [blogged](http://nicolasgallagher.com/git-checkout-spec
     git checkout master -- cards.js
     git commit -m "Update cardsJS from master"
 ## Update
-I finding this workflow very annoying because testing usually involves running the demo HTMLs.
+I'm finding this workflow very annoying because testing usually involves running the demo HTMLs.
 
 I've decided to just mirror `master` in `gh-pages`; see Lea Verou's [blog on syncing with master](http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/) for more details.
 
