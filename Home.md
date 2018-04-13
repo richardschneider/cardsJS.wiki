@@ -1,3 +1,3 @@
 Welcome to the cardsJS wiki!
 
-![King of spades](https://github.com/richardschneider/cardsJS/blob/master/images/KS.svg)
+![King of spades](https://rawgit.com/richardschneider/cardsJS/master/cards/KS.svg)
