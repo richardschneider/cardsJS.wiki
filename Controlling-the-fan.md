@@ -1,4 +1,4 @@
-The rendering of a fan layout, `<div class='hand fan> ... </div>`, is controlled by the `radius`, `spacing` and the `width` parameters.
+The rendering of a fan layout, `<div class='hand fan'> ... </div>`, is controlled by the `radius`, `spacing` and the `width` parameters.
 
 | Parameter | Description |
 | --------- | ----------- |
